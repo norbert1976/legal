@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — RS Studio Furniture</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f5f5f5; color: #222; }
+  .header { background: #1a1a2e; color: #fff; padding: 20px 40px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  .header-left a { color: rgba(255,255,255,0.6); font-size: 13px; text-decoration: none; }
+  .header-left a:hover { color: #fff; }
+  .header-left h1 { font-size: 18px; font-weight: 700; margin-top: 4px; }
+  .lang-bar { display: flex; gap: 6px; }
+  .lang-btn { background: transparent; border: 1px solid rgba(255,255,255,0.35); color: #fff; border-radius: 4px; padding: 4px 12px; cursor: pointer; font-size: 12px; font-weight: 600; }
+  .lang-btn:hover { background: rgba(255,255,255,0.12); }
+  .lang-btn.active { background: #e74c3c; border-color: #e74c3c; }
+  .container { max-width: 720px; margin: 36px auto; padding: 0 20px 60px; }
+  .doc { background: #fff; border-radius: 8px; padding: 36px 40px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+  .doc h1 { font-size: 20px; font-weight: 700; color: #1a1a2e; }
+  .doc .updated { font-size: 12px; color: #aaa; margin-top: 4px; margin-bottom: 28px; }
+  .doc h2 { font-size: 14px; font-weight: 600; color: #333; margin: 22px 0 8px; padding-bottom: 5px; border-bottom: 1px solid #f0f0f0; }
+  .doc p { font-size: 14px; line-height: 1.7; color: #444; margin-bottom: 8px; }
+  .doc ul { padding-left: 20px; margin-bottom: 8px; }
+  .doc ul li { font-size: 14px; line-height: 1.7; color: #444; margin-bottom: 4px; }
+  .doc strong { color: #222; }
+  .footer { text-align: center; padding: 20px; font-size: 12px; color: #aaa; }
+  .footer a { color: #e74c3c; text-decoration: none; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <a href="index.html">← RS Studio Furniture Legal</a>
+    <h1 id="pageTitle">Privacy Policy</h1>
+  </div>
+  <div class="lang-bar">
+    <button class="lang-btn" onclick="setLang('pl')">PL</button>
+    <button class="lang-btn active" onclick="setLang('en')">EN</button>
+    <button class="lang-btn" onclick="setLang('de')">DE</button>
+  </div>
+</div>
+
+<div class="container">
+  <div class="doc" id="docContent"></div>
+</div>
+
+<div class="footer">
+  RS Studio · <a href="mailto:support@rsdesignlab.pl">support@rsdesignlab.pl</a> · <a href="https://rsdesignlab.pl">rsdesignlab.pl</a>
+</div>
+
+<script>
+const TITLES = { pl: 'Polityka prywatności', en: 'Privacy Policy', de: 'Datenschutzerklärung' };
+const UPDATED = { pl: 'Ostatnia aktualizacja: kwiecień 2026', en: 'Last updated: April 2026', de: 'Letzte Aktualisierung: April 2026' };
+
+const CONTENT = {
+  pl: `
+    <h2>1. Administrator danych</h2>
+    <p>Norbert Osiński / RS Studio, rsdesignlab.pl, <strong>support@rsdesignlab.pl</strong></p>
+    <h2>2. Jakie dane zbieramy</h2>
+    <ul>
+      <li><strong>Dane zakupowe:</strong> imię i nazwisko, adres e-mail, dane płatnicze — zbierane przez Lemon Squeezy w naszym imieniu.</li>
+      <li><strong>Identyfikator licencji:</strong> anonimowy identyfikator sprzętowy komputera, używany wyłącznie do egzekwowania limitu jednego urządzenia. Nie pozwala na osobistą identyfikację.</li>
+      <li><strong>Brak danych użytkowania:</strong> Wtyczka nie wysyła żadnych danych telemetrycznych ani zawartości modeli SketchUp na nasze serwery.</li>
+    </ul>
+    <h2>3. Jak używamy danych</h2>
+    <ul>
+      <li>Obsługa subskrypcji i wystawianie licencji.</li>
+      <li>Wysyłka wiadomości transakcyjnych przez Lemon Squeezy.</li>
+      <li>Obsługa klienta.</li>
+    </ul>
+    <h2>4. Udostępnianie danych</h2>
+    <p>Nie sprzedajemy Twoich danych. Dane udostępniane są wyłącznie Lemon Squeezy (obsługa płatności) zgodnie z ich własną polityką prywatności.</p>
+    <h2>5. Okres przechowywania</h2>
+    <p>Dane subskrypcji przechowywane są zgodnie z polskim prawem rachunkowym (5 lat). Możesz zażądać usunięcia danych kontaktując się z nami.</p>
+    <h2>6. Twoje prawa (RODO)</h2>
+    <p>Masz prawo dostępu, poprawiania lub usunięcia swoich danych osobowych. Kontakt: <strong>support@rsdesignlab.pl</strong></p>
+    <h2>7. Pliki cookie</h2>
+    <p>rsdesignlab.pl może używać podstawowych plików cookie analitycznych. Nie używamy ciasteczek reklamowych ani śledzących.</p>`,
+
+  en: `
+    <h2>1. Who We Are</h2>
+    <p>Norbert Osiński / RS Studio, rsdesignlab.pl, <strong>support@rsdesignlab.pl</strong></p>
+    <h2>2. What Data We Collect</h2>
+    <ul>
+      <li><strong>Purchase data:</strong> name, email address, payment information — collected by Lemon Squeezy on our behalf.</li>
+      <li><strong>License identifier:</strong> an anonymous hardware fingerprint of your computer, used solely to enforce the one-device license limit. It cannot be used to personally identify you.</li>
+      <li><strong>No usage data:</strong> the Plugin does not send any telemetry, usage statistics, or SketchUp model data to our servers.</li>
+    </ul>
+    <h2>3. How We Use Your Data</h2>
+    <ul>
+      <li>To process your subscription and issue a license.</li>
+      <li>To send transactional emails via Lemon Squeezy.</li>
+      <li>To provide customer support.</li>
+    </ul>
+    <h2>4. Data Sharing</h2>
+    <p>We do not sell your data. Data is shared only with Lemon Squeezy (payment processing) under their own privacy policy.</p>
+    <h2>5. Data Retention</h2>
+    <p>Subscription records are retained as required by Polish accounting law (5 years). You may request deletion by contacting us.</p>
+    <h2>6. Your Rights (GDPR)</h2>
+    <p>You have the right to access, correct, or delete your personal data. Contact: <strong>support@rsdesignlab.pl</strong></p>
+    <h2>7. Cookies</h2>
+    <p>rsdesignlab.pl may use basic analytics cookies. No advertising or tracking cookies are used.</p>`,
+
+  de: `
+    <h2>1. Verantwortlicher</h2>
+    <p>Norbert Osiński / RS Studio, rsdesignlab.pl, <strong>support@rsdesignlab.pl</strong></p>
+    <h2>2. Welche Daten wir erheben</h2>
+    <ul>
+      <li><strong>Kaufdaten:</strong> Name, E-Mail, Zahlungsdaten — erhoben von Lemon Squeezy in unserem Auftrag.</li>
+      <li><strong>Lizenz-ID:</strong> anonymer Hardware-Fingerabdruck, nur zur Durchsetzung des Ein-Gerät-Limits. Keine persönliche Identifikation möglich.</li>
+      <li><strong>Keine Nutzungsdaten:</strong> das Plugin sendet keine Telemetrie oder Modelldaten an unsere Server.</li>
+    </ul>
+    <h2>3. Verwendung der Daten</h2>
+    <ul>
+      <li>Abonnementverwaltung und Lizenzausstellung.</li>
+      <li>Transaktions-E-Mails über Lemon Squeezy.</li>
+      <li>Kundensupport.</li>
+    </ul>
+    <h2>4. Datenweitergabe</h2>
+    <p>Wir verkaufen keine Daten. Weitergabe nur an Lemon Squeezy gemäß deren Datenschutzerklärung.</p>
+    <h2>5. Speicherdauer</h2>
+    <p>Kaufdaten werden gemäß polnischem Buchführungsrecht (5 Jahre) aufbewahrt. Löschung auf Anfrage möglich.</p>
+    <h2>6. Ihre Rechte (DSGVO)</h2>
+    <p>Recht auf Auskunft, Berichtigung und Löschung. Kontakt: <strong>support@rsdesignlab.pl</strong></p>
+    <h2>7. Cookies</h2>
+    <p>Nur einfache Analyse-Cookies. Keine Werbe- oder Tracking-Cookies.</p>`
+};
+
+let lang = 'en';
+function setLang(l) {
+  lang = l;
+  document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('active', b.textContent === l.toUpperCase()));
+  render();
+}
+function render() {
+  document.getElementById('pageTitle').textContent = TITLES[lang];
+  document.getElementById('docContent').innerHTML =
+    `<h1>${TITLES[lang]}</h1><div class="updated">${UPDATED[lang]}</div>${CONTENT[lang]}`;
+}
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Refund Policy — RS Studio Furniture</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f5f5f5; color: #222; }
+  .header { background: #1a1a2e; color: #fff; padding: 20px 40px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  .header-left a { color: rgba(255,255,255,0.6); font-size: 13px; text-decoration: none; }
+  .header-left a:hover { color: #fff; }
+  .header-left h1 { font-size: 18px; font-weight: 700; margin-top: 4px; }
+  .lang-bar { display: flex; gap: 6px; }
+  .lang-btn { background: transparent; border: 1px solid rgba(255,255,255,0.35); color: #fff; border-radius: 4px; padding: 4px 12px; cursor: pointer; font-size: 12px; font-weight: 600; }
+  .lang-btn:hover { background: rgba(255,255,255,0.12); }
+  .lang-btn.active { background: #e74c3c; border-color: #e74c3c; }
+  .container { max-width: 720px; margin: 36px auto; padding: 0 20px 60px; }
+  .doc { background: #fff; border-radius: 8px; padding: 36px 40px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+  .doc h1 { font-size: 20px; font-weight: 700; color: #1a1a2e; }
+  .doc .updated { font-size: 12px; color: #aaa; margin-top: 4px; margin-bottom: 28px; }
+  .doc h2 { font-size: 14px; font-weight: 600; color: #333; margin: 22px 0 8px; padding-bottom: 5px; border-bottom: 1px solid #f0f0f0; }
+  .doc p { font-size: 14px; line-height: 1.7; color: #444; margin-bottom: 8px; }
+  .doc ul { padding-left: 20px; margin-bottom: 8px; }
+  .doc ul li { font-size: 14px; line-height: 1.7; color: #444; margin-bottom: 4px; }
+  .doc strong { color: #222; }
+  .footer { text-align: center; padding: 20px; font-size: 12px; color: #aaa; }
+  .footer a { color: #e74c3c; text-decoration: none; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <a href="index.html">← RS Studio Furniture Legal</a>
+    <h1 id="pageTitle">Refund Policy</h1>
+  </div>
+  <div class="lang-bar">
+    <button class="lang-btn" onclick="setLang('pl')">PL</button>
+    <button class="lang-btn active" onclick="setLang('en')">EN</button>
+    <button class="lang-btn" onclick="setLang('de')">DE</button>
+  </div>
+</div>
+
+<div class="container">
+  <div class="doc" id="docContent"></div>
+</div>
+
+<div class="footer">
+  RS Studio · <a href="mailto:support@rsdesignlab.pl">support@rsdesignlab.pl</a> · <a href="https://rsdesignlab.pl">rsdesignlab.pl</a>
+</div>
+
+<script>
+const TITLES = { pl: 'Polityka zwrotów', en: 'Refund Policy', de: 'Rückgabebedingungen' };
+const UPDATED = { pl: 'Ostatnia aktualizacja: kwiecień 2026', en: 'Last updated: April 2026', de: 'Letzte Aktualisierung: April 2026' };
+
+const CONTENT = {
+  pl: `
+    <h2>1. Okres próbny</h2>
+    <p>RS Studio Furniture oferuje <strong>7-dniowy bezpłatny okres próbny</strong> z pełną funkcjonalnością. Zachęcamy do dokładnego przetestowania Wtyczki przed zakupem.</p>
+    <h2>2. Warunki zwrotu</h2>
+    <ul>
+      <li><strong>Subskrypcja miesięczna:</strong> możesz zgłosić zwrot w ciągu <strong>14 dni</strong> od pierwszego zakupu, jeśli Wtyczka nie działa zgodnie z opisem, a problem nie mógł zostać rozwiązany przez nasz support.</li>
+      <li><strong>Subskrypcja roczna:</strong> możesz zgłosić zwrot w ciągu <strong>14 dni</strong> od pierwszego zakupu na tych samych warunkach.</li>
+      <li>Zwroty <strong>nie przysługują</strong> za opłaty za odnowienie. Anuluj przed datą odnowienia, aby uniknąć naliczenia opłaty.</li>
+    </ul>
+    <h2>3. Jak zgłosić zwrot</h2>
+    <p>Napisz na <strong>support@rsdesignlab.pl</strong> podając numer zamówienia i opis problemu. Odpowiemy w ciągu 3 dni roboczych.</p>
+    <h2>4. Sytuacje bez prawa do zwrotu</h2>
+    <ul>
+      <li>Zwrot nie przysługuje jeśli Wtyczka była intensywnie używana bez zgłoszenia problemów.</li>
+      <li>Zwrot nie przysługuje po upływie 14 dni od zakupu.</li>
+    </ul>
+    <h2>5. Realizacja zwrotu</h2>
+    <p>Zatwierdzone zwroty realizowane są przez Lemon Squeezy w ciągu 5–10 dni roboczych.</p>`,
+
+  en: `
+    <h2>1. Free Trial</h2>
+    <p>RS Studio Furniture offers a <strong>7-day free trial</strong> with full functionality. We encourage you to evaluate the Plugin thoroughly before purchasing.</p>
+    <h2>2. Refund Eligibility</h2>
+    <ul>
+      <li><strong>Monthly subscriptions:</strong> you may request a refund within <strong>14 days</strong> of the initial purchase if the Plugin does not work as described and the issue cannot be resolved by our support team.</li>
+      <li><strong>Annual subscriptions:</strong> same conditions apply within <strong>14 days</strong> of the initial purchase.</li>
+      <li>Refunds are <strong>not available</strong> for renewal charges. Please cancel before your renewal date.</li>
+    </ul>
+    <h2>3. How to Request a Refund</h2>
+    <p>Contact <strong>support@rsdesignlab.pl</strong> with your order number and a description of the issue. We will respond within 3 business days.</p>
+    <h2>4. Non-Refundable Situations</h2>
+    <ul>
+      <li>Refunds will not be issued if the Plugin was used extensively without reported issues.</li>
+      <li>Refunds are not available after 14 days from the date of purchase.</li>
+    </ul>
+    <h2>5. Processing</h2>
+    <p>Approved refunds are processed through Lemon Squeezy and may take 5–10 business days to appear on your statement.</p>`,
+
+  de: `
+    <h2>1. Kostenlose Testphase</h2>
+    <p>RS Studio Furniture bietet eine <strong>kostenlose 7-tägige Testphase</strong> mit vollem Funktionsumfang.</p>
+    <h2>2. Rückgabeberechtigung</h2>
+    <ul>
+      <li><strong>Monatliche Abonnements:</strong> Rückerstattung innerhalb von <strong>14 Tagen</strong> nach Erstkauf möglich, wenn das Plugin nicht wie beschrieben funktioniert.</li>
+      <li><strong>Jährliche Abonnements:</strong> gleiche Bedingungen innerhalb von <strong>14 Tagen</strong>.</li>
+      <li>Keine Rückerstattung für Verlängerungsgebühren. Bitte vor dem Verlängerungsdatum kündigen.</li>
+    </ul>
+    <h2>3. Rückgabe beantragen</h2>
+    <p>Schreiben Sie an <strong>support@rsdesignlab.pl</strong> mit Bestellnummer und Problembeschreibung. Wir antworten innerhalb von 3 Werktagen.</p>
+    <h2>4. Nicht erstattungsfähige Situationen</h2>
+    <ul>
+      <li>Keine Rückerstattung bei intensiver Nutzung ohne gemeldete Probleme.</li>
+      <li>Keine Rückerstattung nach 14 Tagen ab Kaufdatum.</li>
+    </ul>
+    <h2>5. Bearbeitung</h2>
+    <p>Genehmigte Rückerstattungen über Lemon Squeezy in 5–10 Werktagen.</p>`
+};
+
+let lang = 'en';
+function setLang(l) {
+  lang = l;
+  document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('active', b.textContent === l.toUpperCase()));
+  render();
+}
+function render() {
+  document.getElementById('pageTitle').textContent = TITLES[lang];
+  document.getElementById('docContent').innerHTML =
+    `<h1>${TITLES[lang]}</h1><div class="updated">${UPDATED[lang]}</div>${CONTENT[lang]}`;
+}
+render();
+</script>
+</body>
+</html>

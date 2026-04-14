@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terms of Service — RS Studio Furniture</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f5f5f5; color: #222; }
+  .header { background: #1a1a2e; color: #fff; padding: 20px 40px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  .header-left a { color: rgba(255,255,255,0.6); font-size: 13px; text-decoration: none; }
+  .header-left a:hover { color: #fff; }
+  .header-left h1 { font-size: 18px; font-weight: 700; margin-top: 4px; }
+  .lang-bar { display: flex; gap: 6px; }
+  .lang-btn { background: transparent; border: 1px solid rgba(255,255,255,0.35); color: #fff; border-radius: 4px; padding: 4px 12px; cursor: pointer; font-size: 12px; font-weight: 600; }
+  .lang-btn:hover { background: rgba(255,255,255,0.12); }
+  .lang-btn.active { background: #e74c3c; border-color: #e74c3c; }
+  .container { max-width: 720px; margin: 36px auto; padding: 0 20px 60px; }
+  .doc { background: #fff; border-radius: 8px; padding: 36px 40px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+  .doc h1 { font-size: 20px; font-weight: 700; color: #1a1a2e; }
+  .doc .updated { font-size: 12px; color: #aaa; margin-top: 4px; margin-bottom: 28px; }
+  .doc h2 { font-size: 14px; font-weight: 600; color: #333; margin: 22px 0 8px; padding-bottom: 5px; border-bottom: 1px solid #f0f0f0; }
+  .doc p { font-size: 14px; line-height: 1.7; color: #444; margin-bottom: 8px; }
+  .doc ul { padding-left: 20px; margin-bottom: 8px; }
+  .doc ul li { font-size: 14px; line-height: 1.7; color: #444; margin-bottom: 4px; }
+  .doc strong { color: #222; }
+  .footer { text-align: center; padding: 20px; font-size: 12px; color: #aaa; }
+  .footer a { color: #e74c3c; text-decoration: none; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <a href="index.html">← RS Studio Furniture Legal</a>
+    <h1 id="pageTitle">Terms of Service</h1>
+  </div>
+  <div class="lang-bar">
+    <button class="lang-btn" onclick="setLang('pl')">PL</button>
+    <button class="lang-btn active" onclick="setLang('en')">EN</button>
+    <button class="lang-btn" onclick="setLang('de')">DE</button>
+  </div>
+</div>
+
+<div class="container">
+  <div class="doc" id="docContent"></div>
+</div>
+
+<div class="footer">
+  RS Studio · <a href="mailto:support@rsdesignlab.pl">support@rsdesignlab.pl</a> · <a href="https://rsdesignlab.pl">rsdesignlab.pl</a>
+</div>
+
+<script>
+const TITLES = { pl: 'Warunki korzystania', en: 'Terms of Service', de: 'Nutzungsbedingungen' };
+const UPDATED = { pl: 'Ostatnia aktualizacja: kwiecień 2026', en: 'Last updated: April 2026', de: 'Letzte Aktualisierung: April 2026' };
+
+const CONTENT = {
+  pl: `
+    <h2>1. Postanowienia ogólne</h2>
+    <p>Niniejsze Warunki regulują korzystanie z wtyczki RS Studio Furniture („Wtyczka"), rozszerzenia do SketchUp opracowanego przez Norberta Osińskiego prowadzącego działalność jako RS Studio (rsdesignlab.pl). Zakup lub użytkowanie Wtyczki oznacza akceptację niniejszych warunków.</p>
+    <h2>2. Licencja</h2>
+    <p>Po zakupie subskrypcji otrzymujesz niewyłączną, niezbywalną licencję na korzystanie z Wtyczki na jednym (1) komputerze. Instalacja i użytkowanie na kilku komputerach jednocześnie wymaga osobnej licencji dla każdego urządzenia.</p>
+    <h2>3. Subskrypcja i okres próbny</h2>
+    <ul>
+      <li>Dostępny jest <strong>7-dniowy bezpłatny okres próbny</strong> z pełnym dostępem do wszystkich funkcji.</li>
+      <li>Po jego zakończeniu dalsze korzystanie wymaga aktywnej płatnej subskrypcji (miesięcznej lub rocznej).</li>
+      <li>Płatności pobierane są automatycznie przez Lemon Squeezy. Subskrypcję możesz anulować w dowolnym momencie z panelu konta.</li>
+      <li>Po anulowaniu dostęp trwa do końca opłaconego okresu rozliczeniowego.</li>
+      <li>Po wygaśnięciu subskrypcji Wtyczka przestaje działać do czasu odnowienia.</li>
+    </ul>
+    <h2>4. Aktualizacje</h2>
+    <p>Aktywni subskrybenci otrzymują wszystkie aktualizacje wydane w trakcie subskrypcji bezpłatnie.</p>
+    <h2>5. Własność intelektualna</h2>
+    <p>Wtyczka, jej kod źródłowy oraz wszystkie zasoby pozostają wyłączną własnością RS Studio. Zabronione jest kopiowanie, modyfikowanie, dekompilowanie, inżynieria wsteczna lub dystrybucja Wtyczki.</p>
+    <h2>6. Wyłączenie odpowiedzialności</h2>
+    <p>Wtyczka dostarczana jest „w stanie takim, jaki jest". RS Studio nie gwarantuje nieprzerwanego działania ani przydatności do konkretnego celu. RS Studio nie ponosi odpowiedzialności za jakiekolwiek szkody wynikłe z użytkowania Wtyczki.</p>
+    <h2>7. Prawo właściwe</h2>
+    <p>Niniejsze warunki podlegają prawu polskiemu. Wszelkie spory rozstrzygane są przez sądy polskie.</p>`,
+
+  en: `
+    <h2>1. General</h2>
+    <p>These Terms of Service govern your use of RS Studio Furniture ("the Plugin"), a SketchUp extension developed by Norbert Osiński, operating as RS Studio (rsdesignlab.pl). By purchasing or using the Plugin, you agree to these terms.</p>
+    <h2>2. License</h2>
+    <p>Upon purchase of a subscription, you receive a non-exclusive, non-transferable license to use the Plugin on one (1) computer. Installing or using the Plugin on multiple computers simultaneously requires a separate license for each device.</p>
+    <h2>3. Subscription &amp; Trial</h2>
+    <ul>
+      <li>A <strong>7-day free trial</strong> is available with full access to all features.</li>
+      <li>After the trial, continued use requires an active paid subscription (monthly or annual).</li>
+      <li>Subscriptions are billed automatically through Lemon Squeezy. You may cancel at any time from your account dashboard.</li>
+      <li>Upon cancellation, access continues until the end of the current billing period.</li>
+      <li>Upon expiry of the subscription, the Plugin ceases to function until renewed.</li>
+    </ul>
+    <h2>4. Updates</h2>
+    <p>Active subscribers receive all updates released during their subscription period at no additional cost.</p>
+    <h2>5. Intellectual Property</h2>
+    <p>The Plugin, its source code, and all associated assets remain the exclusive property of RS Studio. Copying, modifying, decompiling, reverse engineering, or distributing the Plugin is strictly prohibited.</p>
+    <h2>6. Disclaimer</h2>
+    <p>The Plugin is provided "as is." RS Studio makes no guarantees regarding uninterrupted operation or fitness for a specific purpose. RS Studio is not liable for any damages resulting from use of the Plugin.</p>
+    <h2>7. Governing Law</h2>
+    <p>These terms are governed by the laws of Poland. Any disputes shall be resolved in Polish courts.</p>`,
+
+  de: `
+    <h2>1. Allgemeines</h2>
+    <p>Diese Nutzungsbedingungen regeln die Verwendung des Plugins RS Studio Furniture („das Plugin"), einer SketchUp-Erweiterung von Norbert Osiński / RS Studio (rsdesignlab.pl). Durch den Kauf oder die Nutzung des Plugins stimmen Sie diesen Bedingungen zu.</p>
+    <h2>2. Lizenz</h2>
+    <p>Mit dem Kauf eines Abonnements erhalten Sie eine nicht-exklusive, nicht übertragbare Lizenz zur Nutzung des Plugins auf einem (1) Computer. Die Installation auf mehreren Computern erfordert eine separate Lizenz für jedes Gerät.</p>
+    <h2>3. Abonnement &amp; Testphase</h2>
+    <ul>
+      <li>Es steht eine <strong>kostenlose 7-tägige Testphase</strong> mit vollem Zugriff auf alle Funktionen zur Verfügung.</li>
+      <li>Nach Ablauf der Testphase ist ein aktives kostenpflichtiges Abonnement erforderlich.</li>
+      <li>Zahlungen werden automatisch über Lemon Squeezy abgerechnet. Kündigung jederzeit möglich.</li>
+      <li>Nach der Kündigung bleibt der Zugang bis zum Ende des Abrechnungszeitraums bestehen.</li>
+      <li>Nach Ablauf wird das Plugin deaktiviert, bis es erneuert wird.</li>
+    </ul>
+    <h2>4. Aktualisierungen</h2>
+    <p>Aktive Abonnenten erhalten alle Updates während ihrer Laufzeit kostenlos.</p>
+    <h2>5. Geistiges Eigentum</h2>
+    <p>Das Plugin und alle zugehörigen Ressourcen bleiben ausschließliches Eigentum von RS Studio. Kopieren, Ändern, Dekompilieren oder Verteilen ist verboten.</p>
+    <h2>6. Haftungsausschluss</h2>
+    <p>Das Plugin wird „wie besehen" bereitgestellt. RS Studio haftet nicht für Schäden durch die Nutzung des Plugins.</p>
+    <h2>7. Anwendbares Recht</h2>
+    <p>Polnisches Recht ist anwendbar. Streitigkeiten werden vor polnischen Gerichten beigelegt.</p>`
+};
+
+let lang = 'en';
+function setLang(l) {
+  lang = l;
+  document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('active', b.textContent === l.toUpperCase()));
+  render();
+}
+function render() {
+  document.getElementById('pageTitle').textContent = TITLES[lang];
+  document.getElementById('docContent').innerHTML =
+    `<h1>${TITLES[lang]}</h1><div class="updated">${UPDATED[lang]}</div>${CONTENT[lang]}`;
+}
+render();
+</script>
+</body>
+</html>
